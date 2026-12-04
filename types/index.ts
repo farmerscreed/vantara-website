@@ -21,8 +21,7 @@ export type Render = {
 };
 
 export type Stat = {
-  value: number;
-  suffix: string;
+  display: string;
   label: string;
 };
 

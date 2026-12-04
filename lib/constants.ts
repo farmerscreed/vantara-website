@@ -11,12 +11,12 @@ export const SITE = {
   phoneRaw: "+2349013888880",
   location: "Port Harcourt, Rivers State, Nigeria",
   description:
-    "Vantara International is a property development company building Primerose Smart City Cluster — 200 smart buildings within New Port City, Rivers State, Nigeria.",
+    "Vantara International is a Port Harcourt building development company constructing homes in Primrose Estates, within New Port City, Eleme, Rivers State, Nigeria.",
 } as const;
 
 export const NAV_SECTIONS = [
   { id: "about", label: "About" },
-  { id: "primerose", label: "Primerose" },
+  { id: "primerose", label: "Primrose" },
   { id: "smart-living", label: "Smart Living" },
   { id: "partnerships", label: "Partnerships" },
   { id: "contact", label: "Contact" },
@@ -24,7 +24,7 @@ export const NAV_SECTIONS = [
 
 export const HERO = {
   tagline: SITE.tagline,
-  cta: { label: "Discover Primerose", href: "#primerose" },
+  cta: { label: "Discover Primrose Estates", href: "#primerose" },
   // Flip via env var or edit directly once public/videos/hero-video.mp4 exists.
   useVideo: process.env.NEXT_PUBLIC_USE_HERO_VIDEO === "true",
   videoSrc: "/videos/hero-video.mp4",
@@ -36,9 +36,9 @@ export const ABOUT = {
   eyebrow: "About Vantara",
   heading: "We build smart communities, at city scale.",
   body: [
-    "Vantara International is a development company focused on large-scale residential and commercial infrastructure. We design, build, and deliver smart communities that integrate modern technology with sustainable construction — creating environments where people thrive and investments appreciate.",
+    "Vantara International is a building development company focused on large-scale residential construction. We build modern, well-planned homes to approved designs and specifications — creating communities where people can live well.",
     "Our approach combines international best practices in urban planning with deep local expertise, enabling us to execute complex, multi-phase developments from concept through delivery.",
-    "Headquartered in Port Harcourt, Nigeria, we operate across the full development lifecycle — land acquisition, architectural design, smart infrastructure integration, construction management, and asset delivery.",
+    "Headquartered in Port Harcourt, Nigeria, we work with landowners and city developers across the building lifecycle — costing, procurement, construction management and delivery of completed homes.",
   ],
   pillars: [
     {
@@ -49,12 +49,12 @@ export const ABOUT = {
     {
       icon: "Cpu",
       label: "Technology",
-      subtext: "Smart infrastructure embedded from foundation",
+      subtext: "Modern planning and building methods",
     },
     {
       icon: "Leaf",
       label: "Sustainability",
-      subtext: "Solar-powered, energy-independent communities",
+      subtext: "Efficient, well-ventilated homes built to last",
     },
     {
       icon: "Globe",
@@ -65,69 +65,66 @@ export const ABOUT = {
 } as const;
 
 export const PRIMEROSE = {
-  eyebrow: "Primerose Smart City Cluster",
+  eyebrow: "Primrose Estates · New Port City",
   heading: "Our flagship development",
   body: [
-    "Primerose is a 200-building smart residential community within New Port City — a 1,000-hectare government-backed urban development in Eleme, Rivers State, Nigeria. Developed in partnership with NPC Development Ltd under the supervision of the Greater Port Harcourt City Development Authority (GPHCDA), Primerose represents the new standard for residential living in West Africa.",
-    "Every building is a four-storey structure housing four self-contained apartments — two spacious 2-bedroom units and two 3-bedroom units — each integrated with smart home technology from the ground up.",
+    "Primrose Estates is a residential community within New Port City — a 1,000-hectare city development in Eleme, Rivers State, Nigeria, on land held by New Port City Development Limited. Vantara International is the building development partner, constructing the homes to New Port City's approved designs and standards.",
+    "Primrose offers two home types: 2-bedroom flats in four-storey (G+3) buildings, and 3-bedroom maisonettes in seven-storey (G+6) buildings. All homes are within a gated, planned estate.",
   ],
   stats: [
-    { value: 200, suffix: "", label: "Buildings" },
-    { value: 800, suffix: "", label: "Residential Units" },
-    { value: 8, suffix: "", label: "Hectares" },
-    { value: 481, suffix: " sqm", label: "Built Area Per Building" },
-    { value: 1000, suffix: "", label: "Hectare City Master Plan" },
+    { display: "2", label: "Home types" },
+    { display: "2-Bed", label: "Flats · G+3 buildings" },
+    { display: "3-Bed", label: "Maisonettes · G+6 buildings" },
+    { display: "1,000", label: "Hectare New Port City plan" },
   ],
   renders: [
-    { src: "/images/render-01.webp", alt: "Primerose — primary aerial view", caption: "Aerial Masterplan" },
-    { src: "/images/render-02.webp", alt: "Primerose — exterior elevation", caption: "Exterior Elevation" },
-    { src: "/images/render-03.webp", alt: "Primerose — residential block detail", caption: "Residential Block" },
-    { src: "/images/render-04.webp", alt: "Primerose — community perspective", caption: "Community Perspective" },
+    { src: "/images/render-01.webp", alt: "Primrose Estates — aerial view (artist's impression)", caption: "Aerial view · Artist's impression" },
+    { src: "/images/render-02.webp", alt: "Primrose Estates — exterior (artist's impression)", caption: "Exterior · Artist's impression" },
+    { src: "/images/render-03.webp", alt: "Primrose Estates — residential block (artist's impression)", caption: "Residential block · Artist's impression" },
+    { src: "/images/render-04.webp", alt: "Primrose Estates — community view (artist's impression)", caption: "Community · Artist's impression" },
   ],
   context: {
     eyebrow: "Situated within New Port City",
     body: [
       "New Port City is a 1,000-hectare smart city development in Eleme, Rivers State — a public-private partnership between the Rivers State Government and Rainbow Heritage Group, supervised by the Greater Port Harcourt City Development Authority (GPHCDA).",
-      "Strategically positioned near the Onne Deep Sea Port, the Export Processing Zone, and Port Harcourt International Airport, New Port City is designed as a self-sustaining urban centre with residential districts, commercial hubs, industrial parks, and 24-hour independent power supply.",
-      "Primerose occupies a prime 8-hectare residential block within this master-planned city.",
+      "Positioned near the Onne Deep Sea Port, the Export Processing Zone and Port Harcourt International Airport, New Port City is planned as a self-sustaining urban centre with residential districts, commercial hubs, industrial parks and its own utilities.",
+      "Primrose Estates is one of the residential communities within this master-planned city.",
     ],
   },
 } as const;
 
 export const SMART_LIVING = {
-  eyebrow: "Smart Living",
-  heading: "Technology built into every home",
-  body: "Every unit in Primerose is designed as a connected, energy-independent living space. Smart infrastructure is not an add-on — it is embedded from the foundation, integrating power, security, connectivity, and automation into a seamless residential experience.",
+  eyebrow: "Estate Living",
+  heading: "Planned for everyday living",
+  body: "Primrose Estates is planned as a complete, secure community within New Port City. Final specifications follow New Port City's approved designs.",
   features: [
     {
-      icon: "Sun",
-      title: "Solar Power System",
-      description:
-        "5kVA independent solar power per unit. Energy independence from day one.",
-    },
-    {
       icon: "Lock",
-      title: "Smart Access Control",
-      description:
-        "Keyless smart lock systems on all entry points. Remote access management.",
+      title: "Gated & Fenced",
+      description: "A perimeter-fenced estate with controlled gate access.",
     },
     {
-      icon: "Camera",
-      title: "Integrated Security",
+      icon: "Sun",
+      title: "Power & Lighting",
       description:
-        "CCTV surveillance infrastructure with estate-wide monitoring capability.",
+        "Estate electricity and street lighting as part of New Port City's infrastructure plan.",
     },
     {
       icon: "Home",
-      title: "Home Automation",
+      title: "Central Water",
       description:
-        "Centralized control of lighting, climate, and electrical systems.",
+        "A central water system with reticulation to every building, and planned drainage.",
+    },
+    {
+      icon: "Camera",
+      title: "Sports & Play",
+      description:
+        "Planned football, basketball and lawn tennis courts, and a children's play area.",
     },
     {
       icon: "Wifi",
-      title: "Fiber Optic Connectivity",
-      description:
-        "High-speed fiber backbone throughout the estate for reliable internet access.",
+      title: "Club House & Mart",
+      description: "A planned club house and mart for residents.",
     },
   ],
 } as const;
@@ -154,5 +151,5 @@ export const PARTNERSHIPS = {
 export const CONTACT = {
   eyebrow: "Get in Touch",
   heading: "Contact us",
-  body: "For general inquiries, press, or partnership discussions — reach us directly.",
+  body: "Interested in a home at Primrose Estates, or in partnering with us? Call or WhatsApp us directly.",
 } as const;

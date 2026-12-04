@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { CONTACT, SITE } from "@/lib/constants";
 
@@ -45,6 +45,22 @@ export function ContactSection() {
                 <span className="block text-xs uppercase tracking-widest text-white/50">Phone</span>
                 <span className="font-sans text-base text-white group-hover:text-gold md:text-lg">
                   {SITE.phone}
+                </span>
+              </div>
+            </a>
+          </FadeIn>
+          <FadeIn delay={0.38} as="li">
+            <a
+              href={`https://wa.me/${SITE.phoneRaw.replace("+", "")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-start gap-4 transition-colors hover:text-gold"
+            >
+              <MessageCircle className="mt-1 h-5 w-5 shrink-0 text-gold" strokeWidth={1.5} />
+              <div>
+                <span className="block text-xs uppercase tracking-widest text-white/50">WhatsApp</span>
+                <span className="font-sans text-base text-white group-hover:text-gold md:text-lg">
+                  Chat with our sales team
                 </span>
               </div>
             </a>

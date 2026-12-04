@@ -33,13 +33,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
+    default: `${SITE.name} — Primrose Estates, New Port City`,
     template: `%s — ${SITE.name}`,
   },
   description: SITE.description,
   keywords: [
     "Vantara International",
-    "Primerose Smart City Cluster",
+    "Primrose Estates",
     "New Port City",
     "Rivers State",
     "Nigeria property development",
@@ -54,13 +54,13 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: `${SITE.name} — ${SITE.tagline}`,
     description:
-      "Building Primerose Smart City Cluster — 200 smart buildings within New Port City, Nigeria.",
+      "Building Primrose Estates — modern homes within New Port City, Eleme, Rivers State, Nigeria.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: `${SITE.name} — Primerose Smart City Cluster`,
+        alt: `${SITE.name} — Primrose Estates, New Port City`,
       },
     ],
   },
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${SITE.name} — ${SITE.tagline}`,
     description:
-      "Building Primerose Smart City Cluster — 200 smart buildings within New Port City, Nigeria.",
+      "Building Primrose Estates — modern homes within New Port City, Eleme, Rivers State, Nigeria.",
     images: ["/og-image.jpg"],
   },
   icons: {
