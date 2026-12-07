@@ -1,4 +1,4 @@
-import { Sun, Lock, Camera, Home, Wifi, type LucideIcon } from "lucide-react";
+import { Sun, Lock, Camera, Home, Wifi, MapPin, type LucideIcon } from "lucide-react";
 
 const ICONS: Record<string, LucideIcon> = {
   Sun,
@@ -6,6 +6,7 @@ const ICONS: Record<string, LucideIcon> = {
   Camera,
   Home,
   Wifi,
+  MapPin,
 };
 
 type FeatureCardProps = {
