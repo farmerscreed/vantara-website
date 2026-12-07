@@ -69,7 +69,7 @@ export const PRIMEROSE = {
   heading: "Our flagship development",
   body: [
     "Primrose Estates is a residential community within New Port City — a 1,000-hectare city development in Eleme, Rivers State, Nigeria, on land held by New Port City Development Limited. Vantara International is the building development partner, constructing the homes to New Port City's approved designs and standards.",
-    "Primrose offers two home types: 2-bedroom flats in four-storey (G+3) buildings, and 3-bedroom maisonettes in seven-storey (G+6) buildings. All homes are within a gated, planned estate.",
+    "Primrose offers two home types: 2-bedroom flats in four-storey (G+3) buildings, and 3-bedroom maisonettes in seven-storey (G+6) buildings. Every home sits within Primrose, a landscaped residential community inside New Port City.",
   ],
   stats: [
     { display: "2", label: "Home types" },
@@ -96,12 +96,12 @@ export const PRIMEROSE = {
 export const SMART_LIVING = {
   eyebrow: "Estate Living",
   heading: "Planned for everyday living",
-  body: "Primrose Estates is planned as a complete, secure community within New Port City. Final specifications follow New Port City's approved designs.",
+  body: "Primrose Estates is planned as a complete, landscaped community within New Port City. Final specifications follow New Port City's approved designs.",
   features: [
     {
-      icon: "Lock",
-      title: "Gated & Fenced",
-      description: "A perimeter-fenced estate with controlled gate access.",
+      icon: "MapPin",
+      title: "A Community Within the City",
+      description: "Its own entrance, tree-lined streets and shared amenities, inside the wider New Port City plan.",
     },
     {
       icon: "Sun",
